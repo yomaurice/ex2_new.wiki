@@ -1,5 +1,5 @@
-general page:
-as explained in the readme file our coding was based on some  main functions and algorithms in this page I will list themand give a very short explanation and then every page will go in to further detail about each one.
+# general page:
+# as explained in the readme file our coding was based on some  main functions and algorithms in this page I will list themand give a very short explanation and then every page will go in to further detail about each one.
 we will first start with the login page.
 the login page was done by using the javafx technology.
 the next function we will talk about is the original placing of the agents.
