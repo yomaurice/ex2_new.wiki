@@ -1,0 +1,1 @@
+the shortest path method is pretty simple. all it does is calls the Diakstra algorithm.
