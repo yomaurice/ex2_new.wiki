@@ -10,3 +10,4 @@ once all agents are assigned to the next Pokémon (can definitely be the same Po
 the  calculation of the fastest (most efficient) way to the Pokémon uses the shortest path method which uses the Dijkstra algorithm. details of the calculation and the methods it uses will be brought on different wiki pages.
 
 this process in the game goes on until the time runs out, and is correct for numerous agents simultaneously.
+we will then bring a nother page that will explain the different problems we had and how we overcame them.
